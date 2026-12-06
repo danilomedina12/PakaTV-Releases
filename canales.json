@@ -82,12 +82,7 @@
     },
     {
       "nombre": "ESPN",
-      "url": "http://158.172.155.130:8000/play/a0d8/index.m3u8",
-      "color_hex": "#CC0000"
-    },
-    {
-      "nombre": "ESPN OP2",
-      "url": "http://158.172.155.130:8000/play/a0d8/index.m3u8",
+      "url": "http://181.78.61.202:8000/play/a01i",
       "color_hex": "#CC0000"
     },
     {
@@ -297,7 +292,7 @@
     },
     {
       "nombre": "ESPN HD",
-      "url": "http://209.61.12.132:9000/play/a06z/index.m3u8",
+      "url": "http://181.78.197.59:8000/play/a0ff/index.m3u8",
       "color_hex": "#CC0000"
     },
     {
