@@ -146,13 +146,18 @@
       "color_hex": "#212121"
     },
     {
+      "nombre": "SONY OP2",
+      "url": "http://38.56.111.14:8000/play/a00b/index.m3u8",
+      "color_hex": "#212121"
+    },
+    {
       "nombre": "A&E",
       "url": "http://209.61.12.132:9000/play/a08l/index.m3u8",
       "color_hex": "#212121"
     },
     {
       "nombre": "CARTOON NETWORK",
-      "url": "http://209.61.12.132:9000/play/a090/index.m3u8",
+      "url": "http://38.56.111.14:8000/play/a03s/index.m3u8",
       "color_hex": "#E91E63"
     },
     {
@@ -177,17 +182,17 @@
     },
     {
       "nombre": "A&E HD",
-      "url": "http://200.106.14.17:8000/play/a0f4/index.m3u8",
+      "url": "http://38.56.111.14:8000/play/a01w/index.m3u8",
       "color_hex": "#212121"
     },
     {
       "nombre": "AMC HD",
-      "url": "http://209.61.12.132:9000/play/a08t/index.m3u8",
+      "url": "http://38.56.111.14:8000/play/a024/index.m3u8",
       "color_hex": "#212121"
     },
     {
       "nombre": "AXN HD",
-      "url": "http://209.61.12.132:9000/play/a09p/index.m3u8",
+      "url": "http://200.110.169.127:8000/play/a07i/index.m3u8",
       "color_hex": "#212121"
     },
     {
@@ -196,8 +201,13 @@
       "color_hex": "#212121"
     },
     {
+      "nombre": "Adult Swim OP2",
+      "url": "http://200.110.169.127:8000/play/a097/index.m3u8",
+      "color_hex": "#212121"
+    },
+    {
       "nombre": "Animal Planet HD",
-      "url": "http://181.78.106.127:5000/play/a0os/index.m3u8",
+      "url": "http://200.110.169.127:8000/play/a0c9/index.m3u8",
       "color_hex": "#009688"
     },
     {
@@ -232,7 +242,7 @@
     },
     {
       "nombre": "DSPORTS",
-      "url": "http://38.252.215.33:8000/play/a00q/index.m3u8",
+      "url": "http://38.56.111.14:8000/play/a041/index.m3u8",
       "color_hex": "#0055A4"
     },
     {
@@ -322,32 +332,32 @@
     },
     {
       "nombre": "HBO 2",
-      "url": "http://167.250.223.26:9998/play/a00m/index.m3u8",
+      "url": "http://38.56.111.14:8000/play/a02t/index.m3u8",
       "color_hex": "#212121"
     },
     {
       "nombre": "HBO HD",
-      "url": "http://167.250.223.26:9998/play/a00l/index.m3u8",
+      "url": "http://38.56.111.14:8000/play/a026/index.m3u8",
       "color_hex": "#212121"
     },
     {
       "nombre": "HBO Plus",
-      "url": "http://167.250.223.26:9998/play/a00n/index.m3u8",
+      "url": "http://38.56.111.14:8000/play/a02s/index.m3u8",
       "color_hex": "#212121"
     },
     {
       "nombre": "HBO XTREME HD",
-      "url": "http://167.250.223.26:9998/play/a00p/index.m3u8",
+      "url": "http://38.56.111.14:8000/play/a01o/index.m3u8",
       "color_hex": "#212121"
     },
     {
       "nombre": "History Channel HD",
-      "url": "http://167.250.223.26:9998/play/a038/index.m3u8",
+      "url": "http://38.56.111.14:8000/play/a005/index.m3u8",
       "color_hex": "#009688"
     },
     {
       "nombre": "Home & Health HD",
-      "url": "http://167.250.223.26:9998/play/a0rb/index.m3u8",
+      "url": "http://38.56.111.14:8000/play/a014/index.m3u8",
       "color_hex": "#009688"
     },
     {
@@ -357,7 +367,7 @@
     },
     {
       "nombre": "Nat Geo HD",
-      "url": "http://167.250.223.26:9998/play/a0rq/index.m3u8",
+      "url": "http://38.56.111.14:8000/play/a006/index.m3u8",
       "color_hex": "#009688"
     },
     {
@@ -377,12 +387,12 @@
     },
     {
       "nombre": "Pasiones HD",
-      "url": "http://181.78.106.127:5000/play/ca017/index.m3u8",
+      "url": "http://38.56.111.14:8000/play/a01a/index.m3u8",
       "color_hex": "#212121"
     },
     {
       "nombre": "STAR CHANNEL",
-      "url": "http://181.78.106.127:5000/play/a0r9/index.m3u8",
+      "url": "http://38.56.111.14:8000/play/a00j/index.m3u8",
       "color_hex": "#1976D2"
     },
     {
@@ -401,28 +411,23 @@
       "color_hex": "#212121"
     },
     {
-      "nombre": "Sun Channel HD",
-      "url": "http://200.106.14.17:8000/play/a0a6/index.m3u8",
-      "color_hex": "#3F51B5"
-    },
-    {
       "nombre": "TNT HD",
-      "url": "http://181.78.106.127:5000/play/ca077/index.m3u8",
+      "url": "http://38.56.111.14:8000/play/a007/index.m3u8",
       "color_hex": "#D81B60"
     },
     {
       "nombre": "TNT Novelas HD",
-      "url": "http://181.78.106.127:5000/play/a0p5/index.m3u8",
+      "url": "http://38.56.111.14:8000/play/a028/index.m3u8",
       "color_hex": "#D81B60"
     },
     {
       "nombre": "TNT Series HD",
-      "url": "http://181.78.106.127:5000/play/a0rr/index.m3u8",
+      "url": "http://38.56.111.14:8000/play/a025/index.m3u8",
       "color_hex": "#D81B60"
     },
     {
       "nombre": "Warner TV HD",
-      "url": "http://209.61.12.132:9000/play/a09o/index.m3u8",
+      "url": "http://38.56.111.14:8000/play/a00c/index.m3u8",
       "color_hex": "#FBC02D"
     }
   ]
